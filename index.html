@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ============================================================
+     SEO TÉCNICO
+     ============================================================ -->
+<title>Guia Essencial de Gramado | Viajando.br — Assessoria de Viagem</title>
+<meta name="description" content="Receba gratuitamente o Guia Essencial de Gramado da Viajando.br. Mais de 15 anos ajudando viajantes a planejar experiências autênticas na Serra Gaúcha.">
+<link rel="canonical" href="https://www.viajandobr.com/guia-gramado">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Viajando.br">
+<meta property="og:title" content="Gramado tem muito para viver. O segredo é saber por onde começar.">
+<meta property="og:description" content="Receba gratuitamente o Guia Essencial de Gramado e descubra como aproveitar melhor sua viagem pela Serra Gaúcha.">
+<meta property="og:image" content="https://www.viajandobr.com/og/guia-gramado-cover.jpg">
+<meta property="og:url" content="https://www.viajandobr.com/guia-gramado">
+<meta property="og:locale" content="pt_BR">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Guia Essencial de Gramado | Viajando.br">
+<meta name="twitter:description" content="Mais de 15 anos ajudando viajantes a descobrir Gramado com mais inteligência e menos ruído.">
+
+<!-- Schema.org — LocalBusiness / TravelAgency -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TravelAgency",
+  "name": "Viajando.br",
+  "description": "Assessoria de viagem especializada em Gramado e Serra Gaúcha, com mais de 15 anos de experiência ajudando viajantes a planejar experiências autênticas.",
+  "areaServed": {
+    "@type": "City",
+    "name": "Gramado, Rio Grande do Sul"
+  },
+  "email": "contato@viajandobr.com",
+  "telephone": "+5554997002956",
+  "sameAs": [
+    "https://wa.me/5554997002956"
+  ],
+  "slogan": "Explorar o turismo sem explorar o turista."
+}
+</script>
+
+<!-- Fonts: Fraunces (display editorial) + Work Sans (corpo/UI) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  /* ============================================================
+     DESIGN TOKENS — "Gramado Boutique Experience"
+     ============================================================ */
+  :root{
+    --creme: #F3ECDE;
+    --creme-alt: #FAF6ED;
+    --dourado: #A9822C;
+    --dourado-deep: #8A6A20;
+    --verde: #1E3A2E;
+    --verde-deep: #142722;
+    --grafite: #292620;
+    --vinho: #6E2A34;
+    --linha: rgba(169,130,44,0.35);
+    --sombra: 0 20px 40px -20px rgba(20,18,12,0.35);
+    --radius: 2px;
+    --max: 1180px;
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background: var(--creme);
+    color: var(--grafite);
+    font-family:'Work Sans', sans-serif;
+    font-size:17px;
+    line-height:1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  img,svg{display:block; max-width:100%;}
+  a{color:inherit; text-decoration:none;}
+  ul{list-style:none;}
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 24px;}
+
+  h1,h2,h3,h4{
+    font-family:'Fraunces', serif;
+    font-weight:500;
+    color: var(--verde-deep);
+    line-height:1.12;
+    letter-spacing:-0.01em;
+  }
+  h1{font-size:clamp(2.1rem, 5vw, 3.6rem); font-weight:560;}
+  h2{font-size:clamp(1.7rem, 3.6vw, 2.6rem);}
+  h3{font-size:clamp(1.2rem, 2.2vw, 1.5rem);}
+  em{font-style:italic; color:var(--dourado-deep);}
+
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:10px;
+    font-size:0.72rem; letter-spacing:0.18em; text-transform:uppercase;
+    color:var(--dourado-deep); font-weight:600; margin-bottom:18px;
+  }
+  /* --- Signature element: carimbo de viagem (stamp) --- */
+  .carimbo{
+    width:34px; height:34px; border-radius:50%;
+    border:1.4px dashed var(--dourado);
+    display:flex; align-items:center; justify-content:center;
+    transform:rotate(-8deg);
+    flex-shrink:0;
+  }
+  .carimbo::after{
+    content:'✈'; font-size:0.85rem; color:var(--dourado-deep);
+  }
+
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:10px;
+    padding:16px 30px; font-family:'Work Sans',sans-serif; font-weight:600;
+    font-size:0.95rem; letter-spacing:0.01em; border-radius:var(--radius);
+    border:1.4px solid transparent; cursor:pointer; transition:all .25s ease;
+    white-space:nowrap;
+  }
+  .btn-primary{background:var(--verde-deep); color:var(--creme-alt);}
+  .btn-primary:hover{background:var(--verde); box-shadow:var(--sombra);}
+  .btn-outline{border-color:var(--grafite); color:var(--grafite); background:transparent;}
+  .btn-outline:hover{border-color:var(--dourado-deep); color:var(--dourado-deep);}
+  .btn-whats{background:var(--dourado-deep); color:var(--creme-alt);}
+  .btn-whats:hover{background:var(--dourado);}
+
+  hr.linha{border:none; border-top:1px solid var(--linha); margin:0;}
+
+  section{padding:96px 0;}
+  @media(max-width:720px){ section{padding:64px 0;} }
+
+  /* ---------- placeholders de imagem (substituíveis) ---------- */
+  .img-placeholder{
+    position:relative; overflow:hidden; border:1px solid var(--linha);
+    display:flex; align-items:flex-end;
+    background-size:cover; background-position:center;
+    min-height:220px;
+  }
+  .img-placeholder figcaption{
+    position:relative; z-index:2; width:100%;
+    padding:14px 16px; font-size:0.72rem; letter-spacing:0.06em;
+    color:var(--creme-alt); background:linear-gradient(to top, rgba(20,18,12,0.65), transparent);
+  }
+  .img-placeholder .tag{
+    position:absolute; top:12px; right:12px; z-index:2;
+    font-size:0.6rem; letter-spacing:0.1em; text-transform:uppercase;
+    color:var(--creme-alt); background:rgba(20,18,12,0.55); padding:4px 8px;
+  }
+  .ph-inverno{background-image:
+    repeating-linear-gradient(115deg, rgba(243,236,222,0.05) 0 2px, transparent 2px 60px),
+    linear-gradient(160deg, var(--verde-deep), var(--verde) 55%, var(--dourado-deep));}
+  .ph-dourado{background-image:
+    repeating-linear-gradient(115deg, rgba(20,18,12,0.06) 0 2px, transparent 2px 60px),
+    linear-gradient(160deg, var(--dourado-deep), var(--grafite) 70%);}
+  .ph-vinho{background-image:
+    repeating-linear-gradient(115deg, rgba(243,236,222,0.05) 0 2px, transparent 2px 60px),
+    linear-gradient(160deg, var(--vinho), var(--grafite) 75%);}
+  .ph-creme{background-image:
+    repeating-linear-gradient(115deg, rgba(41,38,32,0.05) 0 2px, transparent 2px 60px),
+    linear-gradient(160deg, var(--creme-alt), var(--dourado) 140%); }
+  .ph-creme figcaption{color:var(--grafite); background:linear-gradient(to top, rgba(243,236,222,0.85), transparent);}
+  .ph-creme .tag{color:var(--grafite); background:rgba(243,236,222,0.75);}
+
+  /* ---------- HEADER ---------- */
+  header.top{
+    position:sticky; top:0; z-index:50;
+    background:rgba(243,236,222,0.92); backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--linha);
+  }
+  header.top .wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    padding-top:16px; padding-bottom:16px;
+  }
+  .logo{font-family:'Fraunces',serif; font-weight:600; font-size:1.15rem; color:var(--verde-deep);}
+  .logo em{font-style:italic; color:var(--dourado-deep);}
+  header.top .btn{padding:10px 18px; font-size:0.82rem;}
+
+  /* ---------- HERO ---------- */
+  .hero{padding-top:56px;}
+  .hero-grid{
+    display:grid; grid-template-columns: 1.05fr 0.95fr; gap:56px; align-items:center;
+  }
+  @media(max-width:900px){ .hero-grid{grid-template-columns:1fr; gap:32px;} }
+  .hero-copy p.lead{font-size:1.08rem; max-width:46ch; margin:20px 0 28px; color:#3d3a33;}
+  .hero-ctas{display:flex; gap:14px; flex-wrap:wrap; margin-bottom:34px;}
+  .trust-row{display:flex; flex-direction:column; gap:8px; font-size:0.88rem; color:#514d43;}
+  .trust-row li{display:flex; gap:10px; align-items:flex-start;}
+  .trust-row li::before{content:'✓'; color:var(--dourado-deep); font-weight:700;}
+  .hero-img{aspect-ratio:4/5; }
+  @media(max-width:900px){ .hero-img{aspect-ratio:16/10;} }
+
+  /* ---------- PROBLEMA ---------- */
+  .problema{background:var(--verde-deep); color:var(--creme-alt);}
+  .problema h2{color:var(--creme-alt);}
+  .problema .eyebrow{color:#D9C382;}
+  .problema-grid{display:grid; grid-template-columns:1fr 1fr; gap:48px; margin-top:36px;}
+  @media(max-width:800px){ .problema-grid{grid-template-columns:1fr;} }
+  .problema-lista li{padding:16px 0; border-top:1px solid rgba(243,236,222,0.18); font-size:1rem; color:#E7E0D0;}
+  .problema-lista li:last-child{border-bottom:1px solid rgba(243,236,222,0.18);}
+
+  /* ---------- SOLUÇÃO ---------- */
+  .solucao-grid{display:grid; grid-template-columns:0.9fr 1.1fr; gap:56px; align-items:center; margin-top:12px;}
+  @media(max-width:900px){ .solucao-grid{grid-template-columns:1fr;} }
+
+  /* ---------- GUIA / FORM ---------- */
+  .guia{background:var(--dourado); background:linear-gradient(135deg, var(--creme-alt), #ECDFC0);}
+  .guia-card{
+    background:var(--creme-alt); border:1px solid var(--linha);
+    display:grid; grid-template-columns:1fr 1fr; box-shadow:var(--sombra);
+  }
+  @media(max-width:800px){ .guia-card{grid-template-columns:1fr;} }
+  .guia-info{padding:52px;}
+  .guia-form{padding:52px; background:var(--verde-deep);}
+  @media(max-width:520px){ .guia-info,.guia-form{padding:32px 24px;} }
+  .guia-info ul{margin-top:18px;}
+  .guia-info li{padding:8px 0; font-size:0.95rem; color:#3d3a33;}
+  .guia-info li::before{content:'—'; color:var(--dourado-deep); margin-right:8px;}
+  .guia-form h3{color:var(--creme-alt); font-family:'Work Sans',sans-serif; font-weight:600; font-size:1rem; letter-spacing:0.04em; text-transform:uppercase; margin-bottom:20px;}
+  .field{margin-bottom:16px;}
+  .field label{display:block; font-size:0.78rem; color:#C9BE9E; margin-bottom:6px; letter-spacing:0.03em;}
+  .field input{
+    width:100%; padding:13px 14px; background:rgba(243,236,222,0.06);
+    border:1px solid rgba(243,236,222,0.3); color:var(--creme-alt);
+    font-family:'Work Sans',sans-serif; font-size:0.95rem; border-radius:var(--radius);
+  }
+  .field input::placeholder{color:rgba(243,236,222,0.45);}
+  .field input:focus{outline:2px solid var(--dourado); outline-offset:1px; border-color:var(--dourado);}
+  .guia-form .btn-primary{width:100%; background:var(--dourado-deep); margin-top:6px;}
+  .guia-form .btn-primary:hover{background:var(--dourado);}
+  .micro{font-size:0.72rem; color:#B7AC8C; margin-top:12px; text-align:center;}
+
+  /* ---------- EXPERIÊNCIAS ---------- */
+  .exp-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:20px; margin-top:40px;}
+  @media(max-width:980px){ .exp-grid{grid-template-columns:repeat(2,1fr);} }
+  @media(max-width:520px){ .exp-grid{grid-template-columns:1fr;} }
+  .exp-card .img-placeholder{aspect-ratio:3/4; margin-bottom:14px;}
+  .exp-card h4{font-size:1.05rem; margin-bottom:6px;}
+  .exp-card p{font-size:0.88rem; color:#514d43;}
+
+  /* ---------- POR QUE ASSESSORIA (rota tracejada) ---------- */
+  .rota{position:relative; margin-top:56px;}
+  .rota-linha{
+    position:absolute; left:24px; top:20px; bottom:20px; width:0;
+    border-left:2px dashed var(--dourado);
+  }
+  @media(max-width:640px){ .rota-linha{display:none;} }
+  .rota-item{display:grid; grid-template-columns:52px 1fr; gap:24px; padding:26px 0;}
+  .rota-item .carimbo{background:var(--creme); position:relative; z-index:1;}
+  .rota-item h4{margin-bottom:8px;}
+  .rota-item p{color:#514d43; font-size:0.95rem; max-width:62ch;}
+
+  /* ---------- SERVIÇOS ---------- */
+  .servicos-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--linha); margin-top:40px; border:1px solid var(--linha);}
+  @media(max-width:720px){ .servicos-grid{grid-template-columns:1fr;} }
+  .servico-item{background:var(--creme-alt); padding:36px;}
+  .servico-item .eyebrow{margin-bottom:12px;}
+  .servico-item p{color:#514d43; font-size:0.92rem; margin-top:10px;}
+
+  /* ---------- AUTORIDADE ---------- */
+  .autoridade{background:var(--grafite); color:var(--creme-alt);}
+  .autoridade h2{color:var(--creme-alt);}
+  .autoridade .eyebrow{color:#D9C382;}
+  .autoridade-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:rgba(243,236,222,0.15); margin-top:40px; border:1px solid rgba(243,236,222,0.15);}
+  @media(max-width:900px){ .autoridade-grid{grid-template-columns:repeat(2,1fr);} }
+  .autoridade-item{background:var(--grafite); padding:30px; }
+  .autoridade-item .carimbo{border-color:var(--dourado); margin-bottom:16px;}
+  .autoridade-item p{font-size:0.9rem; color:#C9C4B6;}
+  .avaliacoes{margin-top:40px; border-top:1px solid rgba(243,236,222,0.15); padding-top:40px; display:grid; grid-template-columns:repeat(3,1fr); gap:32px;}
+  @media(max-width:900px){ .avaliacoes{grid-template-columns:1fr;} }
+  .avaliacao{font-size:0.92rem; color:#C9C4B6; border-left:2px solid var(--dourado); padding-left:16px;}
+  .avaliacao .fonte{display:block; margin-top:10px; font-size:0.75rem; color:#8f8a7c; letter-spacing:0.03em;}
+
+  /* ---------- WHATSAPP ---------- */
+  .whats{text-align:center;}
+  .whats .wrap{max-width:640px;}
+
+  /* ---------- FAQ ---------- */
+  .faq-item{border-bottom:1px solid var(--linha);}
+  .faq-q{
+    width:100%; text-align:left; background:none; border:none; cursor:pointer;
+    padding:22px 0; display:flex; justify-content:space-between; align-items:center;
+    font-family:'Fraunces',serif; font-size:1.05rem; color:var(--verde-deep);
+  }
+  .faq-q .sinal{font-family:'Work Sans',sans-serif; color:var(--dourado-deep); font-size:1.3rem;}
+  .faq-a{max-height:0; overflow:hidden; transition:max-height .3s ease;}
+  .faq-a p{padding-bottom:22px; color:#514d43; max-width:70ch; font-size:0.95rem;}
+  .faq-item.aberto .faq-a{max-height:220px;}
+
+  /* ---------- CTA FINAL ---------- */
+  .cta-final{background:linear-gradient(160deg, var(--verde-deep), var(--grafite)); color:var(--creme-alt); text-align:center;}
+  .cta-final h2{color:var(--creme-alt); max-width:18ch; margin:0 auto;}
+  .cta-final p{max-width:52ch; margin:20px auto 34px; color:#D9D3C2;}
+  .cta-final .hero-ctas{justify-content:center;}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--creme); border-top:1px solid var(--linha); padding:48px 0 100px;}
+  .footer-grid{display:flex; justify-content:space-between; flex-wrap:wrap; gap:24px;}
+  footer p{font-size:0.85rem; color:#6b665a;}
+  footer .logo{margin-bottom:8px;}
+
+  /* ---------- STICKY MOBILE CTA ---------- */
+  .sticky-cta{
+    position:fixed; left:0; right:0; bottom:0; z-index:60;
+    display:flex; gap:10px; padding:12px 16px;
+    background:rgba(20,18,12,0.94); backdrop-filter:blur(6px);
+    transform:translateY(100%); transition:transform .3s ease;
+  }
+  .sticky-cta.mostrar{transform:translateY(0);}
+  .sticky-cta .btn{flex:1; padding:13px; font-size:0.85rem;}
+  @media(min-width:900px){ .sticky-cta{display:none;} }
+
+  /* Reduced motion */
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    .sticky-cta{transition:none;}
+  }
+</style>
+</head>
+<body>
+
+<!-- =========================================================
+     HEADER
+     ========================================================= -->
+<header class="top">
+  <div class="wrap">
+    <span class="logo">viajando<em>.br</em></span>
+    <a href="#guia" class="btn btn-primary">Quero meu Guia</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- =========================================================
+       1. HERO
+       ========================================================= -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="carimbo"></span> Guia gratuito · Serra Gaúcha</span>
+        <h1>Gramado tem muito para viver. O segredo é saber por onde começar.</h1>
+        <p class="lead">Receba gratuitamente o Guia da Viajando.br e descubra dicas, experiências e informações para aproveitar melhor sua viagem pela Serra Gaúcha.</p>
+        <div class="hero-ctas">
+          <a href="#guia" class="btn btn-primary">Quero receber meu Guia Gratuito</a>
+          <a href="https://wa.me/5554997002956?text=Ol%C3%A1%2C%20quero%20falar%20com%20um%20especialista%20sobre%20minha%20viagem%20a%20Gramado" class="btn btn-outline" target="_blank" rel="noopener">Falar com um especialista</a>
+        </div>
+        <ul class="trust-row">
+          <li>+15 anos de experiência em turismo</li>
+          <li>Experiência baseada em viagens reais dos fundadores</li>
+          <li>Curadoria de experiências na Serra Gaúcha</li>
+        </ul>
+      </div>
+      <figure class="img-placeholder ph-inverno hero-img">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rua%20Coberta%20-%20Gramado%20-%20panoramio.jpg?width=1200" alt="Rua Coberta, um dos pontos centrais de Gramado" loading="lazy" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover;">
+        <span class="tag">Wikimedia Commons</span>
+        <figcaption>Rua Coberta, Gramado<br><small>Foto: Wikimedia Commons · SUBSTITUIR por foto real Viajando.br quando disponível</small></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <hr class="linha">
+
+  <!-- =========================================================
+       2. PROBLEMA
+       ========================================================= -->
+  <section class="problema" id="problema">
+    <div class="wrap">
+      <span class="eyebrow"><span class="carimbo"></span> Antes de organizar, entenda o problema</span>
+      <h2>Planejar Gramado parece simples... até você perceber quantas escolhas existem.</h2>
+      <div class="problema-grid">
+        <ul class="problema-lista">
+          <li>Excesso de informações espalhadas em blogs, grupos e vídeos contraditórios entre si.</li>
+          <li>Dificuldade real para montar um roteiro que faça sentido com o tempo disponível.</li>
+        </ul>
+        <ul class="problema-lista">
+          <li>O medo de escolher um restaurante ou passeio famoso que, no fim, não valia o deslocamento.</li>
+          <li>Perder horas da viagem em decisões que poderiam ter sido resolvidas antes de embarcar.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       3. SOLUÇÃO
+       ========================================================= -->
+  <section class="solucao" id="solucao">
+    <div class="wrap solucao-grid">
+      <figure class="img-placeholder ph-dourado">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Igreja%20de%20S%C3%A3o%20Pedro%20no%20centro%20de%20Gramado%20-%20RS%20em%202020.jpg?width=1000" alt="Arquitetura da Igreja Matriz São Pedro, Gramado" loading="lazy" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover;">
+        <span class="tag">Wikimedia Commons</span>
+        <figcaption>Igreja Matriz São Pedro — detalhe de arquitetura<br><small>Foto: Wikimedia Commons · SUBSTITUIR por foto real Viajando.br quando disponível</small></figcaption>
+      </figure>
+      <div>
+        <span class="eyebrow"><span class="carimbo"></span> Viajando.br</span>
+        <h2>Antes de ajudar pessoas a viajarem, nós também fomos viajantes tentando descobrir os melhores caminhos.</h2>
+        <p style="margin-top:20px; color:#3d3a33; max-width:56ch;">A Viajando.br nasceu da própria experiência dos fundadores como viajantes — não como profissionais de turismo buscando um mercado. Foi por errar rota, perder tempo e também acertar experiências marcantes que veio a vontade de ajudar outras pessoas a viajarem melhor.</p>
+        <p style="margin-top:14px; color:#3d3a33; max-width:56ch;">Isso significa uma curadoria construída por quem já esteve exatamente onde você está agora: no início do planejamento, sem saber por onde começar.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. GUIA GRATUITO (formulário de captura)
+       ========================================================= -->
+  <section class="guia" id="guia">
+    <div class="wrap">
+      <div class="guia-card">
+        <div class="guia-info">
+          <span class="eyebrow"><span class="carimbo"></span> Material gratuito</span>
+          <h2>Guia Essencial de Gramado</h2>
+          <p style="margin-top:16px; color:#3d3a33;">Um guia criado para ajudar você a organizar sua viagem antes mesmo de chegar.</p>
+          <ul>
+            <li>Dicas reais da região, sem enrolação</li>
+            <li>Como organizar seu roteiro por perfil de viagem</li>
+            <li>Experiências que valem o deslocamento — e as que não valem</li>
+            <li>Informações práticas para chegar mais preparado</li>
+          </ul>
+        </div>
+        <form class="guia-form" onsubmit="return false;">
+          <h3>Receba agora, sem custo</h3>
+          <div class="field">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" placeholder="Seu nome completo" required>
+          </div>
+          <div class="field">
+            <label for="whatsapp">WhatsApp</label>
+            <input id="whatsapp" name="whatsapp" type="tel" placeholder="(00) 00000-0000" required>
+          </div>
+          <div class="field">
+            <label for="data-viagem">Data prevista da viagem</label>
+            <input id="data-viagem" name="data_viagem" type="date">
+          </div>
+          <button type="submit" class="btn btn-primary">Receber meu Guia Gratuito</button>
+          <p class="micro">Seus dados são usados apenas para enviar o guia e conversar sobre sua viagem.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       5. EXPERIÊNCIAS EM GRAMADO
+       ========================================================= -->
+  <section class="experiencias" id="experiencias">
+    <div class="wrap">
+      <span class="eyebrow"><span class="carimbo"></span> Antecipação</span>
+      <h2>Porque ninguém quer atravessar a cidade inteira para descobrir que aquele lugar famoso era só famoso mesmo.</h2>
+      <div class="exp-grid">
+        <div class="exp-card">
+          <figure class="img-placeholder ph-inverno">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gramado%20-%20Lago%20Negro.JPG?width=700" alt="Lago Negro, Gramado" loading="lazy" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover;">
+            <span class="tag">Wikimedia Commons</span>
+            <figcaption>Lago Negro<br><small>Foto: Wikimedia Commons</small></figcaption>
+          </figure>
+          <h4>Lago Negro</h4>
+          <p>Paisagens, caminhada entre araucárias e momentos de silêncio raros num roteiro corrido.</p>
+        </div>
+        <div class="exp-card">
+          <figure class="img-placeholder ph-vinho">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rua%20Coberta%20-%20Gramado%20-%20panoramio.jpg?width=700" alt="Rua Coberta, Gramado" loading="lazy" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover;">
+            <span class="tag">Wikimedia Commons</span>
+            <figcaption>Rua Coberta<br><small>Foto: Wikimedia Commons</small></figcaption>
+          </figure>
+          <h4>Rua Coberta</h4>
+          <p>Gastronomia, localização central e a atmosfera que define o inverno gaúcho.</p>
+        </div>
+        <div class="exp-card">
+          <figure class="img-placeholder ph-dourado">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Igreja%20de%20S%C3%A3o%20Pedro%20no%20centro%20de%20Gramado%20-%20RS%20em%202020.jpg?width=700" alt="Igreja Matriz São Pedro, Gramado" loading="lazy" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover;">
+            <span class="tag">Wikimedia Commons</span>
+            <figcaption>Igreja São Pedro<br><small>Foto: Wikimedia Commons</small></figcaption>
+          </figure>
+          <h4>Igreja São Pedro</h4>
+          <p>Arquitetura marcante e um dos pontos mais fotografados — mas nem sempre no horário certo.</p>
+        </div>
+        <div class="exp-card">
+          <figure class="img-placeholder ph-creme">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Catedral%20de%20Pedra%2C%20Canela%20-%20RS.jpg?width=700" alt="Catedral de Pedra, Canela" loading="lazy" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover;">
+            <span class="tag">CC BY-SA 4.0 · Wikimedia</span>
+            <figcaption>Canela — Catedral de Pedra<br><small>Foto: Wikimedia Commons (CC BY-SA 4.0)</small></figcaption>
+          </figure>
+          <h4>Canela</h4>
+          <p>A poucos minutos: Catedral de Pedra e Parque do Caracol, para quem quer ver além de Gramado.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       6. POR QUE TER UMA ASSESSORIA
+       ========================================================= -->
+  <section class="porque" id="porque">
+    <div class="wrap">
+      <span class="eyebrow"><span class="carimbo"></span> O papel da assessoria</span>
+      <h2>Porque uma boa viagem começa antes do embarque.</h2>
+      <div class="rota">
+        <div class="rota-linha"></div>
+        <div class="rota-item">
+          <span class="carimbo"></span>
+          <div>
+            <h4>Menos tempo pesquisando</h4>
+            <p>Você troca horas de pesquisa dispersa em blogs e grupos por uma curadoria já filtrada para o seu perfil de viagem.</p>
+          </div>
+        </div>
+        <div class="rota-item">
+          <span class="carimbo"></span>
+          <div>
+            <h4>Melhores decisões</h4>
+            <p>Cada indicação parte de quem já esteve no lugar do cliente — e sabe o que realmente compensa o tempo e o custo.</p>
+          </div>
+        </div>
+        <div class="rota-item">
+          <span class="carimbo"></span>
+          <div>
+            <h4>Roteiro alinhado ao seu perfil</h4>
+            <p>Casal, família ou primeira viagem: as prioridades mudam, e o roteiro precisa mudar junto.</p>
+          </div>
+        </div>
+        <div class="rota-item">
+          <span class="carimbo"></span>
+          <div>
+            <h4>Suporte humano</h4>
+            <p>Durante o planejamento — e também durante a viagem, se algo sair do previsto.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       7. SERVIÇOS
+       ========================================================= -->
+  <section class="servicos" id="servicos">
+    <div class="wrap">
+      <span class="eyebrow"><span class="carimbo"></span> Como podemos ajudar</span>
+      <h2>Serviços pensados para cada etapa da viagem</h2>
+      <div class="servicos-grid">
+        <div class="servico-item">
+          <span class="eyebrow">Roteiro personalizado</span>
+          <h3>Um roteiro feito para o seu perfil, não um modelo genérico</h3>
+          <p>Organização dos dias considerando ritmo, interesses e tempo disponível — evitando tanto o excesso quanto o vazio na agenda.</p>
+        </div>
+        <div class="servico-item">
+          <span class="eyebrow">Curadoria de experiências</span>
+          <h3>Indicações que já foram filtradas por quem conhece a região</h3>
+          <p>De restaurantes a passeios, cada sugestão parte de experiência real, não de lista genérica de blog.</p>
+        </div>
+        <div class="servico-item">
+          <span class="eyebrow">Organização da viagem</span>
+          <h3>Os detalhes que consomem tempo, resolvidos antes de embarcar</h3>
+          <p>Do deslocamento entre pontos à melhor época para cada passeio — para você chegar sem surpresas.</p>
+        </div>
+        <div class="servico-item">
+          <span class="eyebrow">Suporte ao viajante</span>
+          <h3>Alguém para recorrer se algo mudar durante a viagem</h3>
+          <p>Acompanhamento via WhatsApp para ajustes de última hora ou dúvidas que surgem só quando você já está lá.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       8. AUTORIDADE / PROVA (sem cases fictícios)
+       ========================================================= -->
+  <section class="autoridade" id="autoridade">
+    <div class="wrap">
+      <span class="eyebrow"><span class="carimbo"></span> Por que confiar</span>
+      <h2>Autoridade que vem da experiência, não da promessa.</h2>
+      <div class="autoridade-grid">
+        <div class="autoridade-item">
+          <span class="carimbo"></span>
+          <h4>15+ anos</h4>
+          <p>Transformando planejamento de viagem em experiências personalizadas na Serra Gaúcha.</p>
+        </div>
+        <div class="autoridade-item">
+          <span class="carimbo"></span>
+          <h4>Uma filosofia, não um slogan</h4>
+          <p>Explorar o turismo sem explorar o turista — a régua por trás de cada indicação que fazemos.</p>
+        </div>
+        <div class="autoridade-item">
+          <span class="carimbo"></span>
+          <h4>Um método simples</h4>
+          <p>Entendemos seu perfil de viagem, indicamos experiências alinhadas a ele e organizamos os detalhes para você aproveitar melhor Gramado.</p>
+        </div>
+        <div class="autoridade-item">
+          <span class="carimbo"></span>
+          <h4>Validação pública</h4>
+          <p>Avaliações reais de viajantes, verificadas no Tripadvisor — não depoimentos produzidos por nós.</p>
+        </div>
+      </div>
+
+      <div class="avaliacoes">
+        <div class="avaliacao">
+          Viajantes destacam o processo de perfilamento antes da viagem — idade, preferências, restrições de mobilidade — como o que diferencia o planejamento de um roteiro genérico.
+          <span class="fonte">Avaliação pública verificada — Tripadvisor</span>
+        </div>
+        <div class="avaliacao">
+          Relatos mencionam tranquilidade e organização durante toda a viagem, com ajustes feitos conforme as necessidades do casal ou da família.
+          <span class="fonte">Avaliação pública verificada — Tripadvisor</span>
+        </div>
+        <div class="avaliacao">
+          Outros viajantes descrevem confiança no acompanhamento recebido, mesmo antes de conhecer a equipe pessoalmente.
+          <span class="fonte">Avaliação pública verificada — Tripadvisor</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       9. WHATSAPP
+       ========================================================= -->
+  <section class="whats" id="whatsapp">
+    <div class="wrap">
+      <span class="eyebrow"><span class="carimbo"></span> Fale com a gente</span>
+      <h2>Tem dúvidas sobre sua viagem?</h2>
+      <p style="margin:16px 0 30px; color:#514d43;">Nossa equipe pode ajudar você a organizar sua experiência em Gramado — sem compromisso.</p>
+      <a href="https://wa.me/5554997002956?text=Ol%C3%A1%2C%20tenho%20d%C3%BAvidas%20sobre%20minha%20viagem%20a%20Gramado" class="btn btn-whats" target="_blank" rel="noopener">Conversar pelo WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       10. FAQ
+       ========================================================= -->
+  <section class="faq" id="faq">
+    <div class="wrap" style="max-width:760px;">
+      <span class="eyebrow"><span class="carimbo"></span> Perguntas frequentes</span>
+      <h2>Antes de você perguntar</h2>
+      <div style="margin-top:24px;">
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">O guia gratuito tem algum custo depois?<span class="sinal">+</span></button>
+          <div class="faq-a"><p>Não. O Guia Essencial de Gramado é gratuito e sem letras miúdas. Depois de recebê-lo, você continua no seu ritmo — se quiser ajuda para organizar a viagem, seguimos a conversa por WhatsApp.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Como funciona depois que eu me cadastro?<span class="sinal">+</span></button>
+          <div class="faq-a"><p>Você recebe o guia diretamente no WhatsApp informado e passa a fazer parte do nosso canal de conteúdo sobre Gramado. Não há spam nem venda insistente — só informação útil e, quando fizer sentido, uma conversa sobre como podemos ajudar na sua viagem.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Vocês vendem pacotes ou ingressos de passeios?<span class="sinal">+</span></button>
+          <div class="faq-a"><p>Não trabalhamos como catálogo de passeios ou revenda de ingressos. Nosso papel é de assessoria: ajudamos você a decidir o que faz sentido para o seu perfil de viagem e organizamos os detalhes.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Preciso ter data de viagem definida para pedir o guia?<span class="sinal">+</span></button>
+          <div class="faq-a"><p>Não é obrigatório. Se ainda não tiver uma data fechada, é só deixar o campo em branco — o guia é útil mesmo na fase de decisão.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Atendem famílias e grupos, ou só casais?<span class="sinal">+</span></button>
+          <div class="faq-a"><p>Atendemos casais, famílias e viajantes de primeira viagem — cada roteiro é pensado de acordo com o perfil de quem viaja, não existe um modelo único.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       11. CTA FINAL
+       ========================================================= -->
+  <section class="cta-final" id="cta-final">
+    <div class="wrap">
+      <span class="eyebrow" style="color:#D9C382; justify-content:center; display:flex;"><span class="carimbo" style="border-color:#D9C382;"></span> Comece por aqui</span>
+      <h2>Antes de chegar em Gramado, comece a viver a experiência.</h2>
+      <p>Receba o Guia Gratuito da Viajando.br e prepare sua viagem com informações de quem conhece a região.</p>
+      <div class="hero-ctas">
+        <a href="#guia" class="btn btn-primary" style="background:var(--dourado-deep);">Quero meu Guia Gratuito</a>
+        <a href="https://wa.me/5554997002956" class="btn btn-outline" style="border-color:var(--creme-alt); color:var(--creme-alt);" target="_blank" rel="noopener">Falar com a Viajando.br</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+<footer>
+  <div class="wrap footer-grid">
+    <div>
+      <span class="logo">viajando<em>.br</em></span>
+      <p>Assessoria de Viagem — Experiências e roteiros para Gramado e Serra Gaúcha.</p>
+    </div>
+    <div>
+      <p>WhatsApp: +55 54 99700-2956</p>
+      <p>E-mail: contato@viajandobr.com</p>
+    </div>
+  </div>
+</footer>
+
+<!-- =========================================================
+     STICKY CTA MOBILE
+     ========================================================= -->
+<div class="sticky-cta" id="stickyCta">
+  <a href="#guia" class="btn btn-primary">Quero meu Guia</a>
+  <a href="https://wa.me/5554997002956" class="btn btn-whats" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<script>
+  // FAQ accordion
+  function toggleFaq(btn){
+    var item = btn.parentElement;
+    var estavaAberto = item.classList.contains('aberto');
+    document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('aberto'); i.querySelector('.sinal').textContent='+'; });
+    if(!estavaAberto){ item.classList.add('aberto'); btn.querySelector('.sinal').textContent='–'; }
+  }
+
+  // Sticky mobile CTA — aparece após o hero
+  var stickyCta = document.getElementById('stickyCta');
+  var heroEl = document.getElementById('hero');
+  window.addEventListener('scroll', function(){
+    var limite = heroEl.offsetTop + heroEl.offsetHeight;
+    if(window.scrollY > limite){ stickyCta.classList.add('mostrar'); }
+    else{ stickyCta.classList.remove('mostrar'); }
+  });
+
+  // Formulário — placeholder de integração (substituir por envio real / webhook)
+  var form = document.querySelector('.guia-form');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var nome = document.getElementById('nome').value;
+    var whatsapp = document.getElementById('whatsapp').value;
+    if(!nome || !whatsapp){ return; }
+    // TODO produção: enviar para CRM/planilha e redirecionar para wa.me com mensagem pré-preenchida
+    var msg = encodeURIComponent('Olá, meu nome é ' + nome + '. Acabei de solicitar o Guia Essencial de Gramado.');
+    window.location.href = 'https://wa.me/5554997002956?text=' + msg;
+  });
+</script>
+
+</body>
+</html>
